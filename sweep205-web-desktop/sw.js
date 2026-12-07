@@ -1,5 +1,5 @@
 //название кэша
-const CACHE = "com.trimicr.sweeper205.20261109213422";
+const CACHE = "com.trimicr.sweeper205.20261206084106";
 //префикс названия кэша
 const CACHE_PREFIX = "com.trimicr.sweeper205.";
 //список файлов pwa для кэширования
